@@ -1,0 +1,128 @@
+description: Custom Virtual Gamepad Configuration - Configured by User
+
+# Custom key mappings from keyboard to gamepad controls
+# Types: button, axis, trigger
+# Controls:
+#   Buttons: a, b, x, y, lb, rb, select, start, guide, ls, rs, dpad_up, dpad_down, dpad_left, dpad_right
+#   Axes: left_x, left_y, right_x, right_y
+#   Triggers: lt, rt
+
+mappings:
+  # Movement - Left analog stick
+  # NOTE: Left analog stick is controlled by Thrustmaster flight stick
+  # Keyboard mappings below are fallback when flight stick is not active
+
+  # Movement - Left analog stick (DTRS)
+  d:
+    type: axis
+    control: left_y
+    value: -32767  # Full up/forward
+  t:
+    type: axis
+    control: left_y
+    value: 32767   # Full down/backward
+  r:
+    type: axis
+    control: left_x
+    value: -32767  # Full left
+  s:
+    type: axis
+    control: left_x
+    value: 32767   # Full right
+
+  # Camera/Look - Right analog stick (End, [, Home, ])
+  end:
+    type: axis
+    control: right_y
+    value: -32767  # Look up
+  '[':
+    type: axis
+    control: right_y
+    value: 32767   # Look down
+  home:
+    type: axis
+    control: right_x
+    value: -32767  # Look left
+  ']':
+    type: axis
+    control: right_x
+    value: 32767   # Look right
+
+  # Face buttons (keyboard fallback)
+  a:
+    type: button
+    control: a      # Jump/Accept
+  e:
+    type: button
+    control: b      # Crouch/Cancel
+  x:
+    type: button
+    control: x      # Interact/Action
+  o:
+    type: button
+    control: y      # Reload/Special
+
+  # Philips Foot Pedal buttons
+  pedal_1:
+    type: button
+    control: b      # BTN_TRIGGER (288) -> B button
+  pedal_2:
+    type: button
+    control: a      # BTN_THUMB (289) -> A button
+  pedal_3:
+    type: button
+    control: x      # BTN_THUMB2 (290) -> X button
+  pedal_4:
+    type: button
+    control: y      # BTN_TOP (291) -> Y button
+
+  # Shoulder buttons
+  q:
+    type: button
+    control: lb     # Left shoulder
+  w:
+    type: button
+    control: rb     # Right shoulder
+
+  # Triggers
+  l:
+    type: trigger
+    control: lt     # Left trigger (aim)
+    value: 255      # Full press
+  c:
+    type: trigger
+    control: rt     # Right trigger (shoot)
+    value: 255      # Full press
+
+  # D-pad (arrow keys)
+  up:
+    type: button
+    control: dpad_up
+  down:
+    type: button
+    control: dpad_down
+  left:
+    type: button
+    control: dpad_left
+  right:
+    type: button
+    control: dpad_right
+
+  # System buttons
+  n:
+    type: button
+    control: select  # Menu/Map
+  g:
+    type: button
+    control: start   # Pause
+  escape:
+    type: button
+    control: guide   # Home/System
+
+  # Analog stick clicks
+  v:
+    type: button
+    control: ls      # Left stick click (sprint)
+  z:
+    type: button
+    control: rs      # Right stick click (melee)
